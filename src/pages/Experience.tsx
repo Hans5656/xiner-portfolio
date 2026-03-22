@@ -6,25 +6,25 @@ export default function Experience() {
     <div className="bg-surface selection:bg-secondary-container selection:text-on-secondary-container min-h-screen">
       {/* TopNavBar */}
       <nav className="bg-[#f9f9f9]/80 dark:bg-zinc-900/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
-        <div className="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
-          <Link className="text-xl font-headline italic text-zinc-900 dark:text-zinc-100" to="/">Xiner Shi</Link>
-          <div className="hidden md:flex items-center space-x-12">
-            <Link className="font-headline font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#b36a5e] dark:hover:text-[#a86156] transition-colors duration-300" to="/">Home</Link>
-            <Link className="font-headline font-light tracking-tight italic text-[#b36a5e] dark:text-[#a86156] border-b border-[#b36a5e] pb-1" to="/experience">Experience</Link>
-            <Link className="font-headline font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#b36a5e] dark:hover:text-[#a86156] transition-colors duration-300" to="/thesis">Thesis</Link>
-            <Link className="font-headline font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#b36a5e] dark:hover:text-[#a86156] transition-colors duration-300" to="/content">Content</Link>
+        <div className="flex justify-between items-center w-full px-8 py-6 max-w-6xl mx-auto">
+          <Link className="text-xl font-serif italic text-zinc-900 dark:text-zinc-100" to="/">Xiner Shi</Link>
+          <div className="hidden md:flex items-center gap-10 font-serif font-light tracking-tight italic">
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/">Home</Link>
+            <Link className="text-[#8b493f] dark:text-[#a86156] border-b border-[#8b493f] pb-1 hover:text-[#8b493f] transition-colors duration-300" to="/experience">Experience</Link>
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/thesis">Thesis</Link>
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/content">Content</Link>
           </div>
-          <button className="bg-primary text-on-primary px-6 py-2 rounded-lg font-label text-sm tracking-wide hover:opacity-90 active:scale-95 transition-all duration-200">
-            Contact
-          </button>
+          <div className="flex items-center gap-6">
+            <a className="text-[#8b493f] font-serif italic hover:underline underline-offset-4" href="mailto:arielshj0506@gmail.com">Contact</a>
+          </div>
         </div>
       </nav>
 
-      <main className="max-w-7xl mx-auto px-8 py-16 md:py-24">
+      <main className="max-w-6xl mx-auto px-8 py-16 md:py-24">
         {/* Hero Section */}
-        <header className="mb-24">
-          <span className="font-headline italic text-primary text-xl mb-4 block">Archive of Practice</span>
-          <h1 className="font-headline text-7xl md:text-9xl font-light tracking-tighter text-on-surface leading-none -ml-1 md:-ml-2 uppercase">
+        <header className="mb-16">
+          <span className="font-serif italic text-[#8b493f] text-lg mb-2 block">Archive of Practice</span>
+          <h1 className="font-serif text-6xl md:text-7xl font-light tracking-tight text-zinc-900 leading-tight">
             Experience
           </h1>
         </header>
@@ -34,7 +34,7 @@ export default function Experience() {
           {/* Section 1: Research Analyst */}
           <section>
             <div className="mb-10">
-              <h2 className="font-headline text-4xl font-bold text-on-surface">Research Analyst (Expert Network) — China Insights Consultancy</h2>
+              <h2 className="font-serif text-2xl md:text-3xl font-medium text-zinc-900 leading-tight">Research Analyst (Expert Network) — China Insights Consultancy</h2>
               <p className="font-label text-sm tracking-widest text-primary mt-2 uppercase font-semibold">Nov 2022 – May 2023</p>
             </div>
             <div className="bento-card p-10 md:p-14 rounded-2xl">
@@ -79,13 +79,13 @@ export default function Experience() {
           {/* Section 2: Tourism Case Study */}
           <section>
             <div className="mb-12">
-              <h2 className="font-headline text-4xl font-bold text-on-surface">Tour Guide & Program Coordinator</h2>
+              <h2 className="font-serif text-2xl md:text-3xl font-medium text-zinc-900 leading-tight">Tour Guide & Program Coordinator</h2>
               <p className="font-label text-sm tracking-widest text-primary mt-2 uppercase font-semibold">Shanghai KMT Trip & Jenny’s China Tour | 2019 – 2022</p>
             </div>
             <div className="flex flex-col items-center gap-16">
               {/* Hero Image */}
               <div className="w-full flex justify-center">
-                <img alt="Wukang Road Tour" className="shadow-xl" src="https://lh3.googleusercontent.com/aida/ADBb0uipdzY0zvj797q00i_itVWcbVS6lksCZdWYhfAFkWm4c8pdxJ18MGTbLtoVAGw0diiRrWflth6gC04LXR0z04CPMfxH7NzZCkONS6C_qCR9nirU3N5jr1gRtYjnzzM0e1WWJ2ipILtxeoyiL3Zw6sqj-v73lSUdSrEwFilrxby0rZzXSESe1WekoFTRro3ozLYbViY8rv0gxMRTy28ZVAK8ORpd6_X6PcsB5h6GgiRU3FKX4fmhjtjMqo-1O0dF3-rK8PmR5V_LqQ" style={{ width: '100%', maxWidth: '900px', height: 'auto', borderRadius: '12px', objectFit: 'contain' }} referrerPolicy="no-referrer" />
+                <img alt="Wukang Road Tour" className="shadow-xl" src="/images/wukang-tour.jpg" style={{ width: '100%', maxWidth: '900px', height: 'auto', borderRadius: '12px', objectFit: 'contain' }} referrerPolicy="no-referrer" />
               </div>
               {/* Content Grid */}
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 w-full">
@@ -93,12 +93,14 @@ export default function Experience() {
                   <div className="flex gap-6">
                     <div className="text-3xl">🚀</div>
                     <div className="prose max-w-none font-body text-on-surface">
+                      <h4 className="font-serif text-xl font-semibold text-zinc-900 mb-2">Product Design & Independent Operation</h4>
                       <p>After the pandemic, when large-scale travel was restricted, I independently developed local tourism products in Shanghai. I designed three signature routes (Wukang Road, Shan Road, and the Bund), blending cultural storytelling with curated stops like coffee and dessert shops. I promoted these routes through my own social media accounts and personally led around <b>100 citywalk sessions</b> within a year, serving both corporate clients (e.g., team-building activities, Singapore Chamber of Commerce) and individual customers, most of which were <b>fully booked</b>.</p>
                     </div>
                   </div>
                   <div className="flex gap-6">
                     <div className="text-3xl">💡</div>
                     <div className="prose max-w-none font-body text-on-surface">
+                      <h4 className="font-serif text-xl font-semibold text-zinc-900 mb-2">End-to-End Travel Management</h4>
                       <p>In addition to tours, I also handled customized travel planning. For small private groups (usually under five people), I was responsible for the full process—from itinerary design and hotel/transport bookings to on-site coordination and real-time support during the trip. Some clients did not require me as a guide but relied on me to design and manage their entire travel experience directly.</p>
                     </div>
                   </div>
@@ -107,12 +109,14 @@ export default function Experience() {
                   <div className="flex gap-6">
                     <div className="text-3xl">🌍</div>
                     <div className="prose max-w-none font-body text-on-surface">
+                      <h4 className="font-serif text-xl font-semibold text-zinc-900 mb-2">Cross-Cultural Communication</h4>
                       <p>Before the pandemic, I mainly worked with international clients, including study tours, corporate visits, and small private groups. I led tours in English for diverse audiences, such as university students, corporate clients, and international visitors from regions including the Middle East and Europe. My role required adapting content and pacing to different cultural expectations—for example, balancing efficiency-focused itineraries with more experience-oriented, flexible travel styles.</p>
                     </div>
                   </div>
                   <div className="flex gap-6">
                     <div className="text-3xl">🛡️</div>
                     <div className="prose max-w-none font-body text-on-surface">
+                      <h4 className="font-serif text-xl font-semibold text-zinc-900 mb-2">Crisis Management & Resilience</h4>
                       <p>Across these experiences, I became comfortable <b>managing uncertainty</b>, handling unexpected situations, and adjusting experiences in real time. In one case, when a participant experienced a serious health emergency during a trip, I coordinated extended accommodation, flight changes, and local support to ensure both the individual and the group were properly taken care of.</p>
                     </div>
                   </div>
@@ -125,8 +129,8 @@ export default function Experience() {
 
       {/* Footer */}
       <footer className="bg-[#f3f3f3] dark:bg-zinc-800 py-16 px-8 mt-24">
-        <div className="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto gap-8">
-          <div className="font-label text-xs tracking-widest uppercase text-zinc-500 dark:text-zinc-400">
+        <div className="flex flex-col md:flex-row justify-between items-center w-full max-w-6xl mx-auto gap-8">
+          <div className="font-serif text-xs tracking-widest uppercase text-zinc-500 dark:text-zinc-400 italic">
             XINER SHI • ARIELSHJ0506@GMAIL.COM
           </div>
           <div className="flex gap-12">

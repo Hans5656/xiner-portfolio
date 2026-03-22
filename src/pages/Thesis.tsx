@@ -1,43 +1,46 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { Menu, Globe, Home, Building2, Award } from 'lucide-react';
 
 export default function Thesis() {
   return (
     <div className="bg-surface text-on-surface selection:bg-secondary-container min-h-screen">
       {/* TopNavBar */}
-      <nav className="fixed top-0 z-50 w-full bg-[#f9f9f9]/80 dark:bg-zinc-900/80 backdrop-blur-md">
-        <div className="flex justify-between items-center w-full px-8 py-6 max-w-7xl mx-auto">
+      <nav className="bg-[#f9f9f9]/80 dark:bg-zinc-900/80 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
+        <div className="flex justify-between items-center w-full px-8 py-6 max-w-6xl mx-auto">
           <Link className="text-xl font-serif italic text-zinc-900 dark:text-zinc-100" to="/">Xiner Shi</Link>
-          <div className="hidden md:flex gap-8 items-center">
-            <Link className="font-serif font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/">Home</Link>
-            <Link className="font-serif font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/experience">Experience</Link>
-            <Link className="font-serif font-light tracking-tight italic text-[#8b493f] border-b border-[#8b493f] pb-1 transition-colors duration-300" to="/thesis">Thesis</Link>
-            <Link className="font-serif font-light tracking-tight italic text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/content">Content</Link>
-            <button className="ml-4 px-6 py-2 bg-primary text-on-primary rounded-md font-label text-sm tracking-wide transition-transform active:scale-95 duration-200">Contact</button>
+          <div className="hidden md:flex items-center gap-10 font-serif font-light tracking-tight italic">
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/">Home</Link>
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/experience">Experience</Link>
+            <Link className="text-[#8b493f] dark:text-[#a86156] border-b border-[#8b493f] pb-1 hover:text-[#8b493f] transition-colors duration-300" to="/thesis">Thesis</Link>
+            <Link className="text-zinc-500 dark:text-zinc-400 hover:text-[#8b493f] transition-colors duration-300" to="/content">Content</Link>
           </div>
-          <button className="md:hidden text-primary">
-            <span className="material-symbols-outlined">menu</span>
-          </button>
+          <div className="flex items-center gap-6">
+            <a className="text-[#8b493f] font-serif italic hover:underline underline-offset-4" href="mailto:arielshj0506@gmail.com">Contact</a>
+          </div>
         </div>
       </nav>
 
-      <main className="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+      <main className="pt-32 pb-24 px-8 max-w-6xl mx-auto">
         {/* Hero Section */}
-        <header className="mb-12">
-          <p className="font-headline text-primary italic mb-2 text-lg">Master's Thesis Project</p>
-          <h1 className="font-headline text-6xl md:text-8xl font-bold tracking-tight text-on-surface mb-6 max-w-5xl leading-tight">Tourist–Resident Safety Perception Gap</h1>
-          <div className="bg-white border border-surface-container-highest rounded-2xl p-8 md:p-12 relative overflow-hidden shadow-sm">
-            <div className="relative z-10 max-w-3xl">
-              <h2 className="font-headline text-2xl md:text-3xl leading-tight mb-4">
-                <span className="font-semibold text-primary">What shapes the gap in safety perceptions</span> between tourists and residents?
-              </h2>
-              <div className="w-16 h-1 bg-primary rounded-full"></div>
-            </div>
-            <div className="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none flex items-center justify-end pr-10">
-              <span className="material-symbols-outlined text-[180px]">travel_explore</span>
-            </div>
-          </div>
+        <header className="mb-16">
+          <p className="font-serif italic text-[#8b493f] mb-2 text-lg">Master's Thesis Project</p>
+          <h1 className="font-serif text-5xl md:text-6xl font-light tracking-tight text-zinc-900 leading-tight">
+            Thesis
+          </h1>
         </header>
+
+        <div className="mb-12 bg-white border border-surface-container-highest rounded-2xl p-8 md:p-12 relative overflow-hidden shadow-sm">
+          <div className="relative z-10 max-w-3xl">
+            <h2 className="font-serif text-2xl md:text-3xl leading-tight mb-4 italic">
+              <span className="font-semibold text-[#8b493f]">What shapes the gap in safety perceptions</span> between tourists and residents?
+            </h2>
+            <div className="w-16 h-1 bg-[#8b493f] rounded-full"></div>
+          </div>
+          <div className="absolute top-0 right-0 w-1/3 h-full opacity-5 pointer-events-none flex items-center justify-end pr-10">
+            <Globe className="w-[180px] h-[180px]" />
+          </div>
+        </div>
 
         {/* Methodology Bento Box */}
         <section className="mb-12 grid md:grid-cols-2 gap-6">
@@ -47,13 +50,13 @@ export default function Thesis() {
               <div className="space-y-6">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-primary">
-                    <span className="material-symbols-outlined">house</span>
+                    <Home className="w-5 h-5" />
                   </div>
                   <p className="font-body text-on-surface-variant"><strong>Airbnb reviews</strong> — capture tourists' perceptions</p>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-primary">
-                    <span className="material-symbols-outlined">location_city</span>
+                    <Building2 className="w-5 h-5" />
                   </div>
                   <p className="font-body text-on-surface-variant"><strong>Official city surveys</strong> — capture residents' perceptions</p>
                 </div>
@@ -78,11 +81,11 @@ export default function Thesis() {
           <div className="bg-surface-container-low rounded-2xl p-8 md:p-12 flex flex-col items-center">
             <h3 className="font-label text-xs tracking-[0.2em] text-outline mb-6 text-center uppercase">Data Visualization Dashboard</h3>
             <div className="w-full max-w-5xl bg-white rounded-xl shadow-sm overflow-hidden p-4 md:p-6">
-              <img alt="Data Visualization Chart" className="w-full h-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujQhF5AyPJD6NhXHxd-jRIC5QPE0NdEX_C_L9Qhvmi5I3lmw70SgHJxNUObP49M1vyepIhhV_k-jQoR1omAEeO6KJWNIC4jFrqbUJRjPlAR645kAiA3m2mgaFUdD52YNt6CTbMJc8U9sK4fmPGxspBfvZmTCjx6HYuinohXaXy_gj8bZ6q7sdWfHUIZGJ6-ZayiH9Cxk_8Q3EZrmNS5neuUjGEIOX4R5bIuwwdvTba-4UD3zDOJqN5fXMF-RcndrlD8bcHUwsagpC0" referrerPolicy="no-referrer" />
+              <img alt="Data Visualization Chart" className="w-full h-auto object-contain" src="/images/thesis-viz.jpg" referrerPolicy="no-referrer" />
             </div>
-            <div className="mt-6 max-w-2xl text-center">
-              <p className="text-xs font-body text-zinc-400 italic leading-relaxed">
-                Comparing objective crime rates with perceived safety from <span className="text-blue-500/80 font-medium">tourists</span> and <span className="text-amber-500/80 font-medium">residents</span> across neighborhoods.
+            <div className="mt-8 max-w-3xl text-center">
+              <p className="text-sm md:text-base font-serif text-zinc-700 italic leading-relaxed">
+                Comparing objective crime rates with perceived safety from <span className="text-blue-600 font-semibold">tourists</span> and <span className="text-amber-600 font-semibold">residents</span> across neighborhoods.
               </p>
             </div>
           </div>
@@ -139,7 +142,7 @@ export default function Thesis() {
             <div className="flex flex-col lg:flex-row gap-10 items-start">
               <div className="lg:w-1/3">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="material-symbols-outlined text-3xl" style={{ fontVariationSettings: '"FILL" 1' }}>workspace_premium</span>
+                  <Award className="w-8 h-8 text-white fill-white" />
                   <h3 className="font-label text-[10px] tracking-[0.2em] uppercase opacity-80">Recognition</h3>
                 </div>
                 <p className="text-xl font-headline italic leading-relaxed">
@@ -148,11 +151,11 @@ export default function Thesis() {
               </div>
               <div className="lg:w-2/3 flex flex-wrap md:flex-nowrap items-center gap-6 w-full">
                 <div className="flex flex-col items-center gap-2">
-                  <img alt="Award Ceremony" className="h-[280px] w-auto rounded-lg shadow-lg object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujNB7YXjj49HmJb82ThHroKev2cGy1-gGH8cCfOHmZOPOluYmFK-fBmPvlxsOxousC_PMjt-R5O3wPv-WGnmmH5la6iWWzStP8g24uEopVthBgjQ_NNb5HKG2z32cCwKoV-t547oFdAMyXU1pn1ttWLApARXM70y2T-8Z4yy1Unlj4ITHtqfnY_8dG97wZ6iIByuWGYzU-Wz_MffhAtTFK94wkADsqEg6knqq8qhqCALCQN9vR809T0tcrfqhMzMEsCs1JtJdD7zg" referrerPolicy="no-referrer" />
+                  <img alt="Award Ceremony" className="h-[280px] w-auto rounded-lg shadow-lg object-cover" src="/images/award-ceremony.jpg" referrerPolicy="no-referrer" />
                   <p className="text-[10px] uppercase tracking-widest opacity-70 text-center font-label">Award Ceremony</p>
                 </div>
                 <div className="flex flex-col items-center gap-2">
-                  <img alt="Scholarship Certificate" className="h-[280px] w-auto rounded-[4px] object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugb2q_KznFlUB4CPeAmpJZK-iqkrG9m53hz9f4LXEzVtaML7n9m7dAIIus5ZPShotBiKXqZEJVAmcFpORAUBxtMsmFa8WCbFptRe8JdXUTPApPURzsKUK_tVOtZ4_2R30A_ITKDkCcqK1sqc7L-AWIeqXkKcSKuAWkD23MtkTHXK5erEQrkjQr3vj0YglJvd7g8GttTx5nj2JnKlwA3n8AV1RM6toDSz8bA43TChpbsQ1vpjm__CJFcEJpTkYHMNHOtjYlzvaHibFU" style={{ boxShadow: 'rgba(0, 0, 0, 0.3) 0px 10px 30px' }} referrerPolicy="no-referrer" />
+                  <img alt="Scholarship Certificate" className="h-[280px] w-auto rounded-[4px] object-contain" src="/images/scholarship-cert.jpg" style={{ boxShadow: 'rgba(0, 0, 0, 0.3) 0px 10px 30px' }} referrerPolicy="no-referrer" />
                   <p className="text-[10px] uppercase tracking-widest opacity-70 text-center font-label">Scholarship Certificate</p>
                 </div>
               </div>
@@ -163,8 +166,8 @@ export default function Thesis() {
 
       {/* Footer */}
       <footer className="bg-surface-container border-t border-surface-variant py-8 px-8">
-        <div className="flex flex-col md:flex-row justify-between items-center w-full max-w-7xl mx-auto gap-4">
-          <p className="font-label text-[10px] tracking-widest uppercase text-outline">Xiner Shi • arielshj0506@gmail.com</p>
+        <div className="flex flex-col md:flex-row justify-between items-center w-full max-w-6xl mx-auto gap-4">
+          <p className="font-serif text-xs tracking-widest uppercase text-zinc-500 italic">Xiner Shi • arielshj0506@gmail.com</p>
           <div className="flex gap-8">
             <br/>
           </div>
