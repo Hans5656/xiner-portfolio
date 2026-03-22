@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --color-surface-container: #eeeeee;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary-fixed: #002019;
+  --color-primary-fixed-dim: #ffb4a7;
+  --color-on-error-container: #93000a;
+  --color-inverse-on-surface: #f1f1f1;
+  --color-surface: #FAFAFA;
+  --color-secondary-container: #fecfc8;
+  --color-tertiary: #186855;
+  --color-error: #ba1a1a;
+  --color-tertiary-container: #37816d;
+  --color-surface-dim: #dadada;
+  --color-primary-container: #a86156;
+  --color-secondary-fixed-dim: #e9bcb5;
+  --color-surface-container-high: #e8e8e8;
+  --color-surface-tint: #8e4c41;
+  --color-surface-container-low: #f3f3f3;
+  --color-primary: #8b493f;
+  --color-on-secondary-fixed-variant: #5f3f39;
+  --color-on-background: #1a1c1c;
+  --color-on-surface: #1a1c1c;
+  --color-error-container: #ffdad6;
+  --color-on-tertiary-fixed-variant: #005141;
+  --color-surface-variant: #e2e2e2;
+  --color-surface-bright: #f9f9f9;
+  --color-inverse-surface: #2f3131;
+  --color-primary-fixed: #ffdad4;
+  --color-inverse-primary: #ffb4a7;
+  --color-on-primary-container: #fffbff;
+  --color-tertiary-fixed: #a7f1d9;
+  --color-outline: #867370;
+  --color-on-secondary-fixed: #2d1511;
+  --color-background: #FAFAFA;
+  --color-on-surface-variant: #534340;
+  --color-on-primary-fixed-variant: #71352b;
+  --color-secondary-fixed: #ffdad4;
+  --color-on-error: #ffffff;
+  --color-secondary: #795650;
+  --color-outline-variant: #d8c1be;
+  --color-on-secondary-container: #795751;
+  --color-on-primary-fixed: #390b05;
+  --color-surface-container-highest: #e2e2e2;
+  --color-on-secondary: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-tertiary-fixed-dim: #8bd5be;
+  --color-on-tertiary-container: #f4fff9;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 2rem;
+    bottom: -8rem;
+    width: 1px;
+    background-color: rgba(139, 73, 63, 0.15);
+    transform: translateX(-50%);
+  }
+  .timeline-node {
+    position: relative;
+    z-index: 20;
+  }
+  .timeline-dot {
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #8b493f;
+    transform: translateX(-50%);
+  }
+  .small-caps {
+    font-variant: small-caps;
+  }
+  .card-shadow {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+  .aspect-video-custom {
+    aspect-ratio: 3 / 4;
+  }
+  .bento-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(134, 115, 112, 0.1);
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+  }
+}
