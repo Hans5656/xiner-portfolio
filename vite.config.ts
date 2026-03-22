@@ -6,7 +6,6 @@ import { defineConfig, loadEnv } from 'vite';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   return {
-    // 关键：添加这一行，确保 GitHub Pages 能找到资源
     base: '/xiner-portfolio/',
     plugins: [react(), tailwindcss()],
     define: {
