@@ -253,14 +253,15 @@ main > header { padding-top: 0; }
 .editorial-panel p { font-size: 16px; color: #59645f; }
 .research-opening > h2 { max-width: 850px; }
 .research-lead { font-size: 17px; color: #59645f; max-width: 830px; margin: 16px 0 22px; }
-.research-figure { padding: 0; background: transparent; border: none; border-radius: 0; }
-.research-figure img { width: 100%; height: auto; }
+.research-figure { width: min(90%, 780px); margin-inline: auto; padding: 0; background: transparent; border: none; border-radius: 0; }
+@media (max-width: 600px) { .research-figure { width: 100%; } }
+.research-figure img, .home-research-image img { width: 100%; height: auto; clip-path: inset(0 .45% 0 0); }
 .research-figure figcaption { font-size: 13px; color: #687260; margin-top: 12px; line-height: 1.6; }
 .editorial-takeaway { font-size: 17px; color: #59645f; max-width: 880px; margin-top: 20px; }
 .recognition-story { display: grid; grid-template-columns: 1fr 1.4fr; gap: 36px; align-items: center; }
 .recognition-images { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; min-width: 0; }
 .recognition-images img { width: 100%; height: 230px; object-fit: contain; background: #fff; border: 1px solid #dce2d7; border-radius: 4px; }
-.recognition-images figcaption { font-size: 12px; color: #687260; margin-top: 8px; }
+.recognition-images figcaption { font-size: 12px; color: #687260; margin-top: 8px; text-align: center; }
 .content-opening { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: start; }
 .video-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
 .video-story { min-width: 0; }
@@ -322,7 +323,6 @@ main > header { padding-top: 0; }
 .home-experience-image { margin-top: 28px; }
 .home-experience-image img { height: 220px; border-radius: 2px; }
 .home-research { grid-template-columns: 1fr 1.2fr; align-items: center; }
-.home-research-image img { width: 100%; height: auto; }
 .home-research-image figcaption { font-size: 12px; color: #687260; margin-top: 12px; }
 .home-content { grid-template-columns: 1.2fr 1fr; align-items: center; }
 .home-creator { display: flex; align-items: center; gap: 24px; padding: 16px 0; }
@@ -355,7 +355,7 @@ main > header { padding-top: 0; }
 .entry-perspective .entry-context { font-size: 15px; line-height: 1.7; color: #697465; margin: 12px 0 0; }
 .institution-link { text-decoration: underline; text-decoration-color: #c1a99f; text-underline-offset: 5px; transition: color .2s, text-decoration-color .2s; }
 .institution-link:hover { color: #34543f; text-decoration-color: currentColor; }
-.home-experience-image img { height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+.home-experience-image img { height: auto; object-fit: contain; }
 .chapter-photo img { width: 100%; height: auto; max-height: none; object-fit: contain; border-radius: 2px; }
 @media (max-width: 760px) {
   .entry-perspective { padding-left: 16px; margin: 22px 0; }
@@ -363,15 +363,20 @@ main > header { padding-top: 0; }
 }
 .home-content { grid-template-columns: .85fr 1.4fr; align-items: start; }
 .home-content-story { max-width: 630px; }
-.home-content-story > p { font-size: 16px; color: #59645f; line-height: 1.75; margin-top: 20px; }
-.home-content-story .home-creator { padding: 0 0 20px; gap: 20px; border-bottom: 1px solid #d8ded3; }
+.home-chapter-summary { font-size: 16px; color: #59645f; line-height: 1.75; margin: 0 0 24px; }
+.home-journey .home-experience-image { margin-top: 0; }
+.home-lantern-photo { overflow: hidden; border-radius: 2px; }
+.home-lantern-photo img {
+  display: block;
+  transform: scale(1.09) rotate(3deg);
+  filter: saturate(.84) contrast(.96) brightness(1.025);
+}
+.home-content-story .home-creator { padding: 20px 0 0; gap: 20px; border-top: 1px solid #d8ded3; }
 .home-content-story .home-creator > img { width: 88px; height: 88px; border-radius: 50%; flex-shrink: 0; }
 .home-creator .creator-platform { display: block; font-size: 12px; line-height: 1.6; color: #7b8475; margin-top: 8px; }
 .home-content-story .home-creator p { margin-top: 6px; }
 @media (max-width: 760px) { .home-content { grid-template-columns: 1fr; } }
 
-/* Align the research introduction with the other home chapter headings. */
+/* Keep chapter titles and links on the left, with stories and media on the right. */
 .home-research { grid-template-columns: .85fr 1.4fr; align-items: start; }
-.home-research-summary { text-align: left; margin-left: 0; }
-.home-content-actions { display: flex; justify-content: flex-end; }
 @media (max-width: 760px) { .home-research { grid-template-columns: 1fr; } }
